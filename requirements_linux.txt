@@ -1,0 +1,14 @@
+# Requirements for Ubuntu/Debian Linux
+
+To run the Interactive Report Builder, you need Python and a LaTeX distribution.
+
+1. Install Streamlit (for the UI):
+```bash
+pip install streamlit
+```
+
+2. Install LaTeX components:
+```bash
+sudo apt-get update
+sudo apt-get install texlive-latex-base texlive-latex-extra texlive-fonts-recommended texlive-publishers texlive-science latexmk
+```

@@ -1,0 +1,14 @@
+# Requirements for macOS
+
+To run the Interactive Report Builder, you need Python and a LaTeX distribution.
+
+1. Install Streamlit (for the UI):
+```bash
+pip install streamlit
+```
+
+2. Install LaTeX components using Homebrew:
+```bash
+brew install mactex
+brew install latexmk
+```

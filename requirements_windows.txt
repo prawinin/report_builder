@@ -1,0 +1,18 @@
+# Requirements for Windows
+
+To run the Interactive Report Builder, you need Python and a LaTeX distribution.
+
+1. Install Streamlit (for the UI):
+Open Command Prompt or PowerShell and run:
+```cmd
+pip install streamlit
+```
+
+2. Install LaTeX components:
+- Download and install **MiKTeX** from: https://miktex.org/download
+  (During installation, set "Install missing packages on-the-fly" to "Yes")
+  
+- Download and install **Strawberry Perl** from: https://strawberryperl.com/
+  (This is required for `latexmk` to work properly on Windows)
+
+- Ensure both MiKTeX and Strawberry Perl are added to your system's PATH.
